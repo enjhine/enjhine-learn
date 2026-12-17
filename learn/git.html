@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="https://enjhine.xyz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn Git: Roadmap, Commands &amp; Hands-on Labs | Enjhine Learn</title>
+<meta name="description" content="Track changes, collaborate safely and undo mistakes. A beginner roadmap, commands to try and hands-on labs for Git.">
+<link rel="canonical" href="https://enjhine.xyz/learn/git.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="author" content="Enjhine">
+<meta name="theme-color" content="#0a3a82">
+<!-- Site verification -->
+<meta name="google-site-verification" content="50ii_N7Eu3XjpjBhAQC2c0mCzG08ZrXQAeyofp_9hcs">
+<meta name="msvalidate.01" content="E9411F953448412F854C1FBA584B1383">
+<meta name="yandex-verification" content="288ee8070dd8330c">
+<meta name="google-adsense-account" content="ca-pub-9308517202792186">
+<!-- Icons -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<!-- Feeds -->
+<link rel="alternate" type="application/rss+xml" title="Enjhine Learn RSS" href="/rss.xml">
+<link rel="alternate" type="application/atom+xml" title="Enjhine Learn Atom" href="/atom.xml">
+<!-- Social cards -->
+<meta property="og:site_name" content="Enjhine Learn">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Learn Git: Roadmap, Commands &amp; Hands-on Labs | Enjhine Learn">
+<meta property="og:description" content="Track changes, collaborate safely and undo mistakes. A beginner roadmap, commands to try and hands-on labs for Git.">
+<meta property="og:url" content="https://enjhine.xyz/learn/git.html">
+<meta property="og:image" content="https://enjhine.xyz/assets/og/learn-git.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Learn Git: Roadmap, Commands &amp; Hands-on Labs | Enjhine Learn">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Learn Git: Roadmap, Commands &amp; Hands-on Labs | Enjhine Learn">
+<meta name="twitter:description" content="Track changes, collaborate safely and undo mistakes. A beginner roadmap, commands to try and hands-on labs for Git.">
+<meta name="twitter:image" content="https://enjhine.xyz/assets/og/learn-git.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",wait_for_update:500});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9308517202792186" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://enjhine.xyz/"}, {"@type": "ListItem", "position": 2, "name": "Learn", "item": "https://enjhine.xyz/learn.html"}, {"@type": "ListItem", "position": 3, "name": "Git", "item": "https://enjhine.xyz/learn/git.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between Git and GitHub?", "acceptedAnswer": {"@type": "Answer", "text": "Git is the version-control tool. GitHub is a hosting service built around Git repositories."}}, {"@type": "Question", "name": "How do I undo my last commit?", "acceptedAnswer": {"@type": "Answer", "text": "Use git reset --soft HEAD~1 to keep changes staged, or git revert to create a new commit that undoes it on shared branches."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "Learn Git", "description": "Git records the history of your project so you can experiment on branches, review changes and recover from errors. Every DevOps pipeline starts from a Git commit, which makes it essential.", "inLanguage": "en", "learningResourceType": "Learning path", "provider": {"@id": "https://enjhine.xyz/#org"}, "url": "https://enjhine.xyz/learn/git.html"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr"><div class="wrap nav">
+<a class="brand notranslate" href="/" translate="no"><img src="/assets/logo.png" width="36" height="36" alt="Enjhine logo"><span>Enjhine<b> Learn</b></span></a>
+<ul class="menu" id="menu">
+<li class="has-mega"><button type="button" aria-expanded="false" aria-haspopup="true">Learn <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<div class="mega"><div class="wrap"><div class="mega-grid"><a href="/learn/linux.html"><i>$_</i>Linux</a><a href="/learn/docker.html"><i>[=]</i>Docker</a><a href="/learn/kubernetes.html"><i>k8s</i>Kubernetes</a><a href="/learn/cybersecurity.html"><i>sec</i>Cybersecurity</a><a href="/learn/devops.html"><i>∞</i>DevOps</a><a href="/learn/comptia.html"><i>A+</i>CompTIA</a><a href="/learn/kali-linux.html"><i>kali</i>Kali Linux</a><a href="/learn/aws.html"><i>aws</i>AWS</a><a href="/learn/git.html"><i>git</i>Git</a><a href="/learn/ansible.html"><i>yml</i>Ansible</a><a href="/learn/python.html"><i>py</i>Python</a></div><p style="margin:16px 0 0"><a href="/learn.html">Browse all learning paths &rarr;</a></p></div></div></li>
+<li><a href="/labs.html">Practice Labs</a></li><li><a href="/playgrounds.html">Playgrounds</a></li><li><a href="/tutorials.html">Tutorials</a></li><li><a href="/cheatsheets.html">Cheat Sheets</a></li><li><a href="/guides.html">Guides</a></li><li><a href="/community.html">Community</a></li>
+</ul>
+<div class="tools">
+<a class="ibtn" href="/search.html" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></a>
+<select class="lang notranslate" id="lang" aria-label="Language" translate="no"></select>
+<button class="ibtn" id="theme" type="button" aria-label="Toggle light or dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4V2M12 22v-2M4 12H2M22 12h-2M5.6 5.6L4.2 4.2M19.8 19.8l-1.4-1.4M5.6 18.4l-1.4 1.4M19.8 4.2l-1.4 1.4"/><circle cx="12" cy="12" r="4"/></svg></button>
+<button class="ibtn burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></div></header>
+<main id="main"><div class="phead"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><s>/</s><a href="/learn.html">Learn</a><s>/</s><span>Git</span></nav><h1>Learn Git</h1><p class=lead>Track changes, collaborate safely and undo mistakes.</p><div class="bar" id="tts-bar"><button class="btn sm" id="tts-play" type="button">Listen</button><button class="btn alt sm" id="tts-pause" type="button" disabled>Pause</button><button class="btn alt sm" id="tts-stop" type="button" disabled>Stop</button><select id="tts-rate" aria-label="Speech speed"><option value="0.85">0.85x</option><option value="1" selected>1x</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option></select><button class="btn alt sm" data-share type="button">Share</button><button class="btn alt sm" data-copylink type="button">Copy link</button></div></div></div><div class="wrap layout"><div class="prose tts-root"><p>Git records the history of your project so you can experiment on branches, review changes and recover from errors. Every DevOps pipeline starts from a Git commit, which makes it essential.</p>
+<h2>Why learn Git</h2><ul><li>It is the universal standard for version control.</li><li>Branching makes parallel work and code review simple.</li><li>Git history is the trigger for CI/CD.</li></ul>
+<h2>Git learning roadmap</h2><ol><li>Create a repository and make commits.</li><li>Use branches and merge them.</li><li>Work with remotes: clone, fetch, pull, push.</li><li>Resolve merge conflicts calmly.</li><li>Learn rebase, stash and cherry-pick for tidier history.</li></ol>
+<h2>Commands to try</h2><p>Run these in a practice terminal, one at a time, and read the output.</p><pre><code class="language-bash">git init
+git status
+git switch -c feature/search
+git add -p
+git commit -m &quot;Add search form&quot;
+git log --oneline --graph --decorate</code></pre>
+<aside class="ad" aria-label="Advertisement"><small>Advertisement</small><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-9308517202792186" data-ad-slot="8374036730" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>
+<h2>Hands-on practice resources</h2><p>These external resources let you practise Git in a browser-based environment.</p><h3>Learn</h3><ul class="rlist"><li><a href="https://labex.io/learn/git" target="_blank" rel="noopener noreferrer"><span>Learn Git</span><small>Learn &#8599;</small></a></li></ul><h3>Free labs</h3><ul class="rlist"><li><a href="https://labex.io/free-labs/git" target="_blank" rel="noopener noreferrer"><span>Git Practice</span><small>Free lab &#8599;</small></a></li></ul><h3>Playgrounds</h3><ul class="rlist"><li><a href="https://labex.io/playgrounds/git" target="_blank" rel="noopener noreferrer"><span>Online Git Playground</span><small>Playground &#8599;</small></a></li></ul><h3>Cheat sheets</h3><ul class="rlist"><li><a href="https://labex.io/cheatsheets/git" target="_blank" rel="noopener noreferrer"><span>Git Commands Cheat Sheet</span><small>Cheat sheet &#8599;</small></a></li></ul>
+<h2>Frequently asked questions</h2><details class="faq"><summary>What is the difference between Git and GitHub?</summary><p>Git is the version-control tool. GitHub is a hosting service built around Git repositories.</p></details><details class="faq"><summary>How do I undo my last commit?</summary><p>Use git reset --soft HEAD~1 to keep changes staged, or git revert to create a new commit that undoes it on shared branches.</p></details></div><aside class="aside"><div class="card"><span class="tag">Start here</span><h3>Practise Git now</h3><ul class="rlist"><li><a href="https://labex.io/learn/git" target="_blank" rel="noopener noreferrer"><span>Learn Git</span><small>Learn &#8599;</small></a></li><li><a href="https://labex.io/free-labs/git" target="_blank" rel="noopener noreferrer"><span>Git Practice</span><small>Free lab &#8599;</small></a></li><li><a href="https://labex.io/cheatsheets/git" target="_blank" rel="noopener noreferrer"><span>Git Commands Cheat Sheet</span><small>Cheat sheet &#8599;</small></a></li></ul></div>
+<div class="card"><h3>More paths</h3><ul class="rlist"><li><a href="/learn/linux.html"><span>Linux</span><small>$_</small></a></li><li><a href="/learn/docker.html"><span>Docker</span><small>[=]</small></a></li><li><a href="/learn/kubernetes.html"><span>Kubernetes</span><small>k8s</small></a></li><li><a href="/learn/cybersecurity.html"><span>Cybersecurity</span><small>sec</small></a></li><li><a href="/learn/devops.html"><span>DevOps</span><small>∞</small></a></li><li><a href="/learn/comptia.html"><span>CompTIA</span><small>A+</small></a></li><li><a href="/learn/kali-linux.html"><span>Kali Linux</span><small>kali</small></a></li><li><a href="/learn/aws.html"><span>AWS</span><small>aws</small></a></li><li><a href="/learn/ansible.html"><span>Ansible</span><small>yml</small></a></li><li><a href="/learn/python.html"><span>Python</span><small>py</small></a></li></ul></div>
+<a class="card" href="/guides/git-workflow-basics-for-teams.html"><span class="tag">Guide</span><h3>Git Workflow Basics for Teams</h3></a></aside></div></main>
+<footer class="ftr"><div class="wrap">
+<div class="fgrid">
+<div><a class="brand notranslate" href="/" translate="no" style="margin-bottom:12px"><img src="/assets/logo.png" width="36" height="36" alt="Enjhine logo" loading="lazy"><span>Enjhine<b> Learn</b></span></a>
+<p>Learn Linux, DevOps and cybersecurity with hands-on labs. Enjhine is an independent learning guide that links to practice labs, playgrounds and cheat sheets.</p></div>
+<div><h3>LEARN</h3><ul><li><a href="/learn/linux.html">Linux</a></li><li><a href="/learn/docker.html">Docker</a></li><li><a href="/learn/kubernetes.html">Kubernetes</a></li><li><a href="/learn/cybersecurity.html">Cybersecurity</a></li><li><a href="/learn/devops.html">DevOps</a></li><li><a href="/learn/comptia.html">CompTIA</a></li><li><a href="/learn/kali-linux.html">Kali Linux</a></li><li><a href="/learn.html">All paths</a></li></ul></div>
+<div><h3>EXPLORE</h3><ul><li><a href="/labs.html">Practice Labs</a></li><li><a href="/playgrounds.html">Playgrounds</a></li><li><a href="/tutorials.html">Tutorials</a></li><li><a href="/cheatsheets.html">Cheat Sheets</a></li><li><a href="/guides.html">Guides</a></li><li><a href="/community.html">Community</a></li><li><a href="/search.html">Search</a></li></ul></div>
+<div><h3>ENJHINE</h3><ul><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/privacy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms</a></li><li><a href="/disclaimer.html">Disclaimer</a></li><li><a href="/sitemap.html">Sitemap</a></li><li><a href="/rss.xml">RSS</a> &middot; <a href="/atom.xml">Atom</a></li><li><a href="/ads.txt">ads.txt</a></li></ul></div>
+</div>
+<div class="fext"><span style="color:var(--text)">MORE PRACTICE (LABEX):</span><a href="https://labex.io/tutorials" target="_blank" rel="noopener noreferrer">Tutorials</a><a href="https://labex.io/free-labs" target="_blank" rel="noopener noreferrer">Free Labs</a><a href="https://labex.io/linuxjourney" target="_blank" rel="noopener noreferrer">Linux Journey</a><a href="https://labex.io/exercises" target="_blank" rel="noopener noreferrer">Exercises</a><a href="https://labex.io/forum" target="_blank" rel="noopener noreferrer">Forum</a><a href="https://labex.io/flashcards" target="_blank" rel="noopener noreferrer">Flashcards</a><a href="https://support.labex.io/" target="_blank" rel="noopener noreferrer">Support</a><a href="mailto:info@labex.io">Contact</a><a href="https://labex.io/blog" target="_blank" rel="noopener noreferrer">Blog</a><a href="https://labex.io/teams" target="_blank" rel="noopener noreferrer">Teams</a><a href="https://changelog.labex.io/" target="_blank" rel="noopener noreferrer">Changelog</a><a href="https://labex.io/privacy" target="_blank" rel="noopener noreferrer">Privacy</a><a href="https://labex.io/terms" target="_blank" rel="noopener noreferrer">Terms</a></div>
+<div class="fbot"><span>&copy; 2026 Enjhine. All rights reserved. Third-party names belong to their owners.</span><span>Copying is limited to short excerpts with source attribution.</span></div>
+</div></footer>
+<div class="modal" id="share" role="dialog" aria-modal="true" aria-labelledby="sh-h"><div class="mbox">
+<div class="mhead"><h3 id="sh-h">Share this page</h3><button class="ibtn" id="sc-close" type="button" aria-label="Close">&times;</button></div>
+<div class="scard"><img id="sc-img" alt="" width="1200" height="630"><div><b id="sc-title"></b><span id="sc-desc"></span><small id="sc-host"></small></div></div>
+<div class="sgrid">
+<a data-s="wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.2A9 9 0 1012 3z"/><path d="M9 8.5c.5 3 2.5 5 5.5 6l1.5-1.5-2-1-1 .7c-.8-.4-1.5-1.1-1.9-1.9l.7-1-1-2z"/></svg>WhatsApp</a><a data-s="tg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/></svg>Telegram</a>
+<a data-s="x" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg>X</a><a data-s="fb" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>Facebook</a>
+<a data-s="li" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 8v.01M12 17v-6M12 13a3 3 0 016 0v4"/></svg>LinkedIn</a><a data-s="rd" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="7"/><circle cx="9.5" cy="12.5" r="1"/><circle cx="14.5" cy="12.5" r="1"/><path d="M9.5 16c1.5 1 3.5 1 5 0M12 6l1-3 4 1"/></svg>Reddit</a>
+<a data-s="em"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a><button type="button" id="sc-native" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>More</button></div>
+<div class="urlrow"><input id="sc-url" readonly aria-label="Page link"><button class="btn sm" id="sc-copy" type="button">Copy link</button></div>
+</div></div>
+<div class="consent" id="consent" role="region" aria-label="Cookie consent"><p>We use cookies for ads and to remember your settings. You can accept personalised ads or keep only essential cookies. See our <a href="/privacy.html">Privacy Policy</a>.</p><button class="btn alt sm" data-consent="denied" type="button">Essential only</button><button class="btn sm" data-consent="granted" type="button">Accept</button></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="gt-el"></div>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
