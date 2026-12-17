@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://enjhine.xyz/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://enjhine.xyz/learn.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://enjhine.xyz/learn/linux.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://enjhine.xyz/learn/docker.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://enjhine.xyz/learn/kubernetes.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://enjhine.xyz/learn/cybersecurity.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://enjhine.xyz/learn/devops.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://enjhine.xyz/learn/comptia.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://enjhine.xyz/learn/kali-linux.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://enjhine.xyz/learn/aws.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://enjhine.xyz/learn/git.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://enjhine.xyz/learn/ansible.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://enjhine.xyz/learn/python.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://enjhine.xyz/labs.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/playgrounds.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/tutorials.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/cheatsheets.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/community.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/guides.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/guides/linux-commands-every-beginner-needs.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/guides/docker-vs-virtual-machines.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/guides/kubernetes-core-concepts-explained.html</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/guides/git-workflow-basics-for-teams.html</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/guides/ethical-hacking-lab-safety-and-legal-basics.html</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/guides/devops-learning-path-in-90-days.html</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/about.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/contact.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/privacy.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/terms.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/disclaimer.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://enjhine.xyz/sitemap.html</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+</urlset>
